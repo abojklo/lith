@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner-pixel.png" alt="IronRank: versions and updates, a gym app by ORVC Studios" width="100%">
+  <img src="assets/banner-pixel-v2.png" alt="IronRank: versions and updates, a gym app by ORVC Studios" width="100%">
 </p>
 
 <p align="center">
