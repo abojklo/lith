@@ -28,7 +28,7 @@ IronRank is in testing with a few friends, on iPhone and Android.
 
 | Version | Released | Highlights |
 |---|---|---|
-| [v1.4](updates/v1.4.md) | 20 Dec 2026 | Renamed to Lith; edit sets and swap exercises; see what a plan change does to your body |
+| [v1.4](updates/v1.4.md) | 20 Dec 2026 | Renamed to Lith; edit sets, reps, weights and exercises; see what a plan change does to your body |
 | [v1.3](updates/v1.3.md) | 20 Dec 2026 | Food photos also recognise fruit and vegetables, and learn from what you pick |
 | [v1.2](updates/v1.2.md) | 20 Dec 2026 | Food photo recognition on Android, a Food intro, the workout button in the middle |
 | [v1.1](updates/v1.1.md) | 20 Dec 2026 | The Food update: 7,300 foods, barcodes, goals that learn your real burn, rest timer |
