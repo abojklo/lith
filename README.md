@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="updates/v1.4.md"><img src="https://img.shields.io/badge/Latest-v1.4-111111?style=for-the-badge" alt="Latest: v1.4"></a>
+  <a href="updates/v1.5.md"><img src="https://img.shields.io/badge/Latest-v1.5-111111?style=for-the-badge" alt="Latest: v1.5"></a>
   <img src="https://img.shields.io/badge/iPhone-Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="iPhone app in Swift">
   <img src="https://img.shields.io/badge/Android-Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Android app in Kotlin">
   <img src="https://img.shields.io/badge/Status-Testing-E8B030?style=for-the-badge" alt="Status: testing">
@@ -28,6 +28,7 @@ IronRank is in testing with a few friends, on iPhone and Android.
 
 | Version | Released | Highlights |
 |---|---|---|
+| [v1.5](updates/v1.5.md) | 20 Dec 2026 | Build a meal from its ingredients, 12,500 foods, simpler search |
 | [v1.4](updates/v1.4.md) | 20 Dec 2026 | Renamed to Lith; edit sets, reps, weights and exercises; see what a plan change does to your body |
 | [v1.3](updates/v1.3.md) | 20 Dec 2026 | Food photos also recognise fruit and vegetables, and learn from what you pick |
 | [v1.2](updates/v1.2.md) | 20 Dec 2026 | Food photo recognition on Android, a Food intro, the workout button in the middle |
