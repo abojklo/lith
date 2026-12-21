@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="updates/v1.5.2.md"><img src="https://img.shields.io/badge/Latest-v1.5.2-111111?style=for-the-badge" alt="Latest: v1.5.2"></a>
+  <a href="updates/v1.6.0.md"><img src="https://img.shields.io/badge/Latest-v1.6.0-111111?style=for-the-badge" alt="Latest: v1.6.0"></a>
   <img src="https://img.shields.io/badge/iPhone-Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="iPhone app in Swift">
   <img src="https://img.shields.io/badge/Android-Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Android app in Kotlin">
   <img src="https://img.shields.io/badge/Status-Testing-E8B030?style=for-the-badge" alt="Status: testing">
@@ -28,6 +28,7 @@ Lith is in testing with a few friends, on iPhone and Android.
 
 | Version | Released | Highlights |
 |---|---|---|
+| [v1.6.0](updates/v1.6.0.md) | 21 Dec 2026 | Accounts and cloud backup across iPhone and Android, glutes, 10 new exercises |
 | [v1.5.2](updates/v1.5.2.md) | 20 Dec 2026 | Weighted back extensions; workload counts every exercise |
 | [v1.5.1](updates/v1.5.1.md) | 20 Dec 2026 | Fixes: Food summary on bigger text, sizes in Build a meal |
 | [v1.5](updates/v1.5.md) | 20 Dec 2026 | Build a meal from its ingredients, 12,500 foods, simpler search |
@@ -49,7 +50,7 @@ Lith is in testing with a few friends, on iPhone and Android.
 - **Food:** 12,500 foods with plain names, a meal builder (type the ingredients, get the macros), packaged products
   online, barcode scanning, food photo recognition, and calorie and protein goals for losing
   fat, staying the same or building muscle, which adjust to your own body as you log.
-- **Private by design:** no account, no ads, no tracking. Everything stays on the phone.
+- **Private by design:** no ads and no tracking. Your data lives on your phone with a private backup on your account (EU servers).
 
 ## 📱 Screenshots
 
