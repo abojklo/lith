@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="updates/v1.6.0.md"><img src="https://img.shields.io/badge/Latest-v1.6.0-111111?style=for-the-badge" alt="Latest: v1.6.0"></a>
+  <a href="updates/v1.7.0.md"><img src="https://img.shields.io/badge/Latest-v1.7.0-111111?style=for-the-badge" alt="Latest: v1.7.0"></a>
   <img src="https://img.shields.io/badge/iPhone-Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="iPhone app in Swift">
   <img src="https://img.shields.io/badge/Android-Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Android app in Kotlin">
   <img src="https://img.shields.io/badge/Status-Testing-E8B030?style=for-the-badge" alt="Status: testing">
@@ -28,6 +28,8 @@ Lith is in testing with a few friends, on iPhone and Android.
 
 | Version | Released | Highlights |
 |---|---|---|
+| [v1.7.0](updates/v1.7.0.md) | 22 Dec 2026 | Personal records, achievements, share card, weekly report, smarter progression, faster food |
+| [v1.6.1](updates/v1.6.1.md) | 22 Dec 2026 | Update prompts and announcements inside the app |
 | [v1.6.0](updates/v1.6.0.md) | 21 Dec 2026 | Accounts and cloud backup across iPhone and Android, glutes, 10 new exercises |
 | [v1.5.2](updates/v1.5.2.md) | 20 Dec 2026 | Weighted back extensions; workload counts every exercise |
 | [v1.5.1](updates/v1.5.1.md) | 20 Dec 2026 | Fixes: Food summary on bigger text, sizes in Build a meal |
