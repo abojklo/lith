@@ -62,3 +62,5 @@ main.legal nav a{margin-right:18px}
  .top nav a:not(:last-child){display:none}
  .shots img{height:460px}
 }
+
+.beta{display:inline-block;margin-right:.6em;padding:.15em .6em;border:1px solid #C99A45;border-radius:999px;color:#E6C27E;font-weight:600;letter-spacing:.02em}

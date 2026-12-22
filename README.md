@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="#-get-lith"><img src="https://img.shields.io/badge/status-closed%20testing-C99A45?style=for-the-badge&labelColor=0B0A09" alt="Status: closed testing"></a>
   <a href="updates/v1.7.0.md"><img src="https://img.shields.io/badge/latest-v1.7.0-E4C47E?style=for-the-badge&labelColor=0B0A09" alt="Latest version v1.7.0"></a>
   <img src="https://img.shields.io/badge/platforms-iPhone%20%C2%B7%20Android-F3EFE7?style=for-the-badge&labelColor=0B0A09" alt="Platforms: iPhone and Android">
   <img src="https://img.shields.io/badge/price-free-A69F94?style=for-the-badge&labelColor=0B0A09" alt="Free">
@@ -10,6 +11,9 @@
 </p>
 
 <h3 align="center">Rank every lift.</h3>
+
+> [!NOTE]
+> **Lith is in testing.** It's used by a small group of testers on iPhone and Android and isn't in the App Store or Google Play yet. Things can change between versions, and feedback is very welcome.
 
 <p align="center">
   <b>Lith</b> is a gym tracker that gives every muscle a medal.<br>
