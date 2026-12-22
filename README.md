@@ -104,6 +104,7 @@ This repo is Lith's public changelog: every version and what changed in it. The 
 
 | Version | Released | Highlights |
 |---|---|---|
+| [v1.7.1](updates/v1.7.1.md) | 22 Dec 2026 | Workout buddies. Add friends with a 6-letter code, see when they trained, and send them a  |
 | [v1.7.0](updates/v1.7.0.md) | 22 Dec 2026 | Change your workout. Not feeling legs today? Tap Change workout on Plan to train something |
 | [v1.6.1](updates/v1.6.1.md) | 22 Dec 2026 | Update prompts and announcements inside the app |
 | [v1.6.0](updates/v1.6.0.md) | 21 Dec 2026 | Accounts and cloud backup across iPhone and Android, glutes, 10 new exercises |
