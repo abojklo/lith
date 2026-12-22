@@ -1,30 +1,102 @@
 <p align="center">
-  <img src="assets/banner-pixel-v4.png" alt="Lith: versions and updates, a gym app by ORVC Studios" width="100%">
+  <img src="assets/banner.webp" alt="Lith: rank every lift. A gym app for iPhone and Android by ORVC Studios" width="100%">
 </p>
 
 <p align="center">
-  <a href="updates/v1.7.0.md"><img src="https://img.shields.io/badge/Latest-v1.7.0-111111?style=for-the-badge" alt="Latest: v1.7.0"></a>
-  <img src="https://img.shields.io/badge/iPhone-Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="iPhone app in Swift">
-  <img src="https://img.shields.io/badge/Android-Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Android app in Kotlin">
-  <img src="https://img.shields.io/badge/Status-Testing-E8B030?style=for-the-badge" alt="Status: testing">
+  <a href="updates/v1.7.0.md"><img src="https://img.shields.io/badge/latest-v1.7.0-E4C47E?style=for-the-badge&labelColor=0B0A09" alt="Latest version v1.7.0"></a>
+  <img src="https://img.shields.io/badge/platforms-iPhone%20%C2%B7%20Android-F3EFE7?style=for-the-badge&labelColor=0B0A09" alt="Platforms: iPhone and Android">
+  <img src="https://img.shields.io/badge/price-free-A69F94?style=for-the-badge&labelColor=0B0A09" alt="Free">
+  <a href="docs/privacy.html"><img src="https://img.shields.io/badge/privacy-first-6E9C84?style=for-the-badge&labelColor=0B0A09" alt="Privacy first: no ads, no tracking"></a>
+</p>
+
+<h3 align="center">Rank every lift.</h3>
+
+<p align="center">
+  <b>Lith</b> is a gym tracker that gives every muscle a medal.<br>
+  Log your sets and climb from Iron to Legend, based on how strong you are for your bodyweight.<br>
+  It plans your next workout, picks the weights and keeps track of what you eat.
 </p>
 
 <p align="center">
-  <sub>AN APP BY</sub><br>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/orvc-dark-mode.png">
-    <img src="assets/orvc-light-mode.png" alt="ORVC Studios" width="170">
-  </picture>
+  <a href="https://abojklo.github.io/lith/">Website</a> &nbsp;·&nbsp;
+  <a href="#-versions">Versions</a> &nbsp;·&nbsp;
+  <a href="docs/privacy.html">Privacy</a> &nbsp;·&nbsp;
+  <a href="docs/terms.html">Terms</a>
 </p>
 
-**Lith** (formerly IronRank) is a gym tracker by **ORVC Studios** that gives every lift a rank. Log your sets and each muscle group
-climbs from Iron to Bronze, Silver, Gold and beyond, based on how strong you are for your bodyweight. The app plans
-your next workout, picks the weights, and keeps track of what you eat.
+<br>
 
-This repo is Lith's public changelog: every version and what changed in it. The app's code stays private.
-Lith is in testing with a few friends, on iPhone and Android.
+<p align="center">
+  <img src="assets/phones/ranks.png" width="23%" alt="Ranks: Gold II with every muscle group's medal">
+  <img src="assets/phones/plan.png" width="23%" alt="The plan: Upper A day with a Change workout button">
+  <img src="assets/phones/food.png" width="23%" alt="Food: calories and macros, describe your meal">
+  <img src="assets/phones/body.png" width="23%" alt="The body map in your medal colours, achievements and leaderboard">
+</p>
+<p align="center"><sub>Lith on Android, with a made-up demo lifter.</sub></p>
+
+## ✨ What it does
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### 🥇 Ranks and medals
+Every muscle group gets a medal from your best lifts compared with your bodyweight, plus an overall rank. Rank-ups get a medal moment.
+
+</td>
+<td width="33%" valign="top">
+
+### 🗓️ A plan that adapts
+A weekly split built from your gym's equipment, with weight and reps for every exercise. Not feeling legs? **Change workout** and the week re-plans around it.
+
+</td>
+<td width="33%" valign="top">
+
+### 🏆 PRs and achievements
+Your best lift for every exercise, a gold New PR banner while you train, 24 achievements, a weekly report and a card to share your rank.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### 🍽️ Food, described
+Type "kebab with fries" and Lith fills in every ingredient with grams and macros. 4,600 branded foods, 12,500 plain ones, barcodes and photo recognition.
+
+</td>
+<td valign="top">
+
+### 🧍 The body map
+A marble statue whose muscles light up in their medal colours as you train them this week.
+
+</td>
+<td valign="top">
+
+### 🔥 Leaderboard and challenges
+Compare ranks with other Lith users (opt in), join seasonal challenges and keep your week-streak flame alive.
+
+</td>
+</tr>
+</table>
+
+Also: big exercise animations, quick set logging, workout and rest timers, a plate calculator, a calendar of every workout and monthly charts per muscle. Calorie and protein goals that adjust to your own body as you log.
+
+## 🏅 The medal ladder
+
+<p align="center">
+  <img src="assets/medal-ladder.png" width="100%" alt="The eight tiers: Iron, Bronze, Silver, Gold, Platinum, Diamond, Master and Legend">
+</p>
+
+Each tier has three steps (III, II, I). Work your way up per exercise, per muscle and overall.
+
+## 📲 Get Lith
+
+Lith is in closed testing on iPhone and Android. **Ask Oliver for an invite.** There are no store listings yet.
+More on the [Lith website](https://abojklo.github.io/lith/).
 
 ## 📜 Versions
+
+This repo is Lith's public changelog: every version and what changed in it. The app's code stays private.
 
 | Version | Released | Highlights |
 |---|---|---|
@@ -40,42 +112,27 @@ Lith is in testing with a few friends, on iPhone and Android.
 | [v1.1](updates/v1.1.md) | 20 Dec 2026 | The Food update: 7,300 foods, barcodes, goals that learn your real burn, rest timer |
 | [v1.0](updates/v1.0.md) | 19 Dec 2026 | First test build: ranks, the plan, logging, the body map, calendar and charts |
 
-## 🏋️ What's in the app
+## 🔒 Privacy and terms
 
-- **Ranks:** every muscle group gets a rank from its best lifts compared with your bodyweight, and an overall rank
-  from all of them. Rank-ups get a medal moment.
-- **The plan:** a weekly split (push/pull/legs, upper/lower or full body) built from your gym's equipment, with the
-  weight and reps for every exercise. Skipped exercises move to a later day that fits them.
-- **Logging:** big exercise animations, quick set logging, a workout timer and a rest timer.
-- **The body map:** a marble statue whose muscles light up as you train them this week.
-- **Progress:** a calendar of every workout (plan a workout on any free day) and monthly charts per muscle.
-- **Food:** 12,500 foods with plain names, a meal builder (type the ingredients, get the macros), packaged products
-  online, barcode scanning, food photo recognition, and calorie and protein goals for losing
-  fat, staying the same or building muscle, which adjust to your own body as you log.
-- **Private by design:** no ads and no tracking. Your data lives on your phone with a private backup on your account (EU servers).
+No ads, no analytics, no tracking. Your workouts and food live on your phone, with an optional private backup on EU servers.
+Read the [privacy policy](docs/privacy.html) and the [terms](docs/terms.html).
 
-## 📱 Screenshots
+## 🛠️ Built with and credits
 
-<p align="center">
-  <img src="assets/screenshots/ranks.jpg" width="24%" alt="Ranks: Gold III and the muscles trained this week">
-  <img src="assets/screenshots/plan.jpg" width="24%" alt="The plan: Upper A with weights and reps for every exercise">
-  <img src="assets/screenshots/swap.jpg" width="24%" alt="Change an exercise: sets, reps, weight, or swap it for Lith's best picks">
-  <img src="assets/screenshots/what-changes.jpg" width="24%" alt="What your new plan does to your body">
-  <img src="assets/screenshots/build-a-meal.jpg" width="24%" alt="Build a meal from its ingredients">
-  <img src="assets/screenshots/search.jpg" width="24%" alt="Food search showing the best match">
-  <img src="assets/screenshots/food.jpg" width="24%" alt="The Food tab with today's calories and macros">
-  <img src="assets/screenshots/charts.jpg" width="24%" alt="Progress: monthly charts">
-</p>
-
-<p align="center"><sub>Lith 1.5 on Android, with a made-up demo lifter.</sub></p>
-
-## 🛠️ Built with
-
-SwiftUI and SwiftData on iPhone, Kotlin and Jetpack Compose on Android. Food data from USDA FoodData Central (public
-domain) and Open Food Facts (Open Database License). Food photos are recognised on the phone with Apple's Vision on
-iPhone and Google's open AIY Food and MobileNet models (Apache 2.0) on Android.
+SwiftUI and SwiftData on iPhone, Kotlin and Jetpack Compose on Android. Food data from
+[USDA FoodData Central](https://fdc.nal.usda.gov/) (public domain) and [Open Food Facts](https://world.openfoodfacts.org/)
+(Open Database License). Food photos are recognised on the phone with Apple's Vision on iPhone and Google's open AIY Food and
+MobileNet models (Apache 2.0) on Android.
 
 ---
 
-Made by **ORVC Studios** (Oliver Oravec) · [LinkedIn](https://www.linkedin.com/in/oliver-oravec/) ·
-[Grow a Cloud](https://github.com/abojklo/grow-a-cloud)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/orvc-dark-mode.png">
+    <img src="assets/orvc-light-mode.png" alt="ORVC Studios" width="150">
+  </picture>
+  <br>
+  <sub>Made by <b>ORVC Studios</b> in Slovakia · Oliver Oravec ·
+  <a href="https://www.linkedin.com/in/oliver-oravec/">LinkedIn</a> ·
+  <a href="https://github.com/abojklo/grow-a-cloud">Grow a Cloud</a></sub>
+</p>
