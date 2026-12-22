@@ -28,7 +28,7 @@ Lith is in testing with a few friends, on iPhone and Android.
 
 | Version | Released | Highlights |
 |---|---|---|
-| [v1.7.0](updates/v1.7.0.md) | 22 Dec 2026 | Personal records, achievements, share card, weekly report, smarter progression, faster food |
+| [v1.7.0](updates/v1.7.0.md) | 22 Dec 2026 | Change your workout. Not feeling legs today? Tap Change workout on Plan to train something |
 | [v1.6.1](updates/v1.6.1.md) | 22 Dec 2026 | Update prompts and announcements inside the app |
 | [v1.6.0](updates/v1.6.0.md) | 21 Dec 2026 | Accounts and cloud backup across iPhone and Android, glutes, 10 new exercises |
 | [v1.5.2](updates/v1.5.2.md) | 20 Dec 2026 | Weighted back extensions; workload counts every exercise |
