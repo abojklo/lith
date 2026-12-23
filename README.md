@@ -40,52 +40,52 @@
 
 <a id="features"></a>
 
-<img src="assets/anim/ranks.webp" align="right" width="36%" alt="Animation: the Ranks screen with a Silver III medal, then scrolling down to the muscle medals and the body map">
+<img src="assets/anim/ranks.webp" align="right" width="30%" alt="Animation: the Ranks screen with a Silver III medal, then scrolling down to the muscle medals and the body map">
 <br>
-<img src="assets/h/ranks.png" width="58%" alt="Every muscle gets a medal">
+<img src="assets/h/ranks.png" width="62%" alt="Every muscle gets a medal">
 
 🥇 Your best lifts, compared with your bodyweight. Every muscle gets its own medal, plus an overall rank. Rank-ups get a medal moment.
 
 <br clear="all">
 <br>
 
-<img src="assets/anim/log-pr.webp" align="left" width="36%" alt="Animation: logging a squat set, then the New PR banner and a Quads rank-up">
+<img src="assets/anim/log-pr.webp" align="left" width="30%" alt="Animation: logging a squat set, then the New PR banner and a Quads rank-up">
 <br>
-<img src="assets/h/pr.png" width="58%" alt="Hit a PR, see it">
+<img src="assets/h/pr.png" width="62%" alt="Hit a PR, see it">
 
 🏆 Log a set and Save turns into a checkmark. Beat your best and a New PR banner drops in, with a rank-up if you earned one. 24 achievements, a weekly report and a card to share.
 
 <br clear="all">
 <br>
 
-<img src="assets/anim/plan-change.webp" align="right" width="36%" alt="Animation: the Plan screen, Change this day sheet, picking Upper, and the week re-flowing">
+<img src="assets/anim/plan-change.webp" align="right" width="30%" alt="Animation: the Plan screen, Change this day sheet, picking Upper, and the week re-flowing">
 <br>
-<img src="assets/h/plan.png" width="58%" alt="A plan that adapts">
+<img src="assets/h/plan.png" width="62%" alt="A plan that adapts">
 
 🗓️ A weekly split from your gym's equipment, with weight and reps for every exercise. Not feeling legs? **Change this day** and the week re-plans. Back after being sick? Lith lowers your weights and ramps you up again.
 
 <br clear="all">
 <br>
 
-<img src="assets/phones/body.png" align="left" width="36%" alt="The body map in medal colours, with achievements and the leaderboard">
+<img src="assets/phones/body.png" align="left" width="30%" alt="The body map in medal colours, with achievements and the leaderboard">
 <br>
-<img src="assets/h/body.png" width="58%" alt="A body map in medal colours">
+<img src="assets/h/body.png" width="62%" alt="A body map in medal colours">
 
 🧍 A marble statue whose muscles light up in their medal colours as you train them this week. Plus a leaderboard and seasonal challenges, both opt in.
 
 <br clear="all">
 <br>
 
-<img src="assets/phones/food.png" align="right" width="36%" alt="The Food screen: calories, macros and a describe-your-meal box">
+<img src="assets/phones/food.png" align="right" width="30%" alt="The Food screen: calories, macros and a describe-your-meal box">
 <br>
-<img src="assets/h/food.png" width="58%" alt="Food, described">
+<img src="assets/h/food.png" width="62%" alt="Food, described">
 
 🍽️ Type "kebab with fries" and get every ingredient with grams and macros. 4,600 branded foods, 12,500 plain ones, barcodes and photo recognition.
 
 <br clear="all">
 <br>
 
-<p align="center"><img src="assets/h/together.png" width="58%" alt="Train with friends"></p>
+<p align="center"><img src="assets/h/together.png" width="62%" alt="Train with friends"></p>
 
 <p align="center">
 👥 <b>Workout buddies</b>: add friends with a 6-letter code, see when they trained, send a 💪.<br>
