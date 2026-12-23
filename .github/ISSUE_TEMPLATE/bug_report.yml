@@ -1,0 +1,49 @@
+name: Bug report
+description: Something in Lith isn't working
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for testing Lith. Please don't include passwords or other private details.
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: The version number of Lith you are using.
+      placeholder: "1.7.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - iPhone
+        - Android
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: Phone model
+      placeholder: "Pixel 8, iPhone 14 ..."
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Open Plan\n2. Tap Change this day\n3. ..."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead
+      description: A screenshot helps.
+    validations:
+      required: true

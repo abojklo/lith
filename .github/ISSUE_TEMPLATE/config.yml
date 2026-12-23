@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Privacy policy
+    url: https://abojklo.github.io/lith/privacy.html
+    about: How Lith handles your data
+  - name: Email lithgym@gmail.com
+    url: mailto:lithgym@gmail.com
+    about: For anything private, such as account or data questions
