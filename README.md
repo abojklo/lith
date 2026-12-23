@@ -34,7 +34,8 @@
   <a href="docs/privacy.html">Privacy</a> &nbsp;·&nbsp;
   <a href="docs/terms.html">Terms</a> &nbsp;·&nbsp;
   <a href="https://github.com/abojklo/lith/issues/new/choose">Report a bug</a> ·
-  <a href="https://www.tiktok.com/@lithapp">TikTok @lithapp</a>
+  <a href="https://www.tiktok.com/@lithapp">TikTok @lithapp</a> ·
+  <a href="https://www.instagram.com/lith.gym/">Instagram @lith.gym</a>
 </p>
 
 <p align="center"><img src="assets/numbers.png" width="100%" alt="84 exercises, 11 muscle groups, 8 medal tiers, over 17,000 foods and 175 meal dishes"></p>
