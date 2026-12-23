@@ -33,7 +33,8 @@
   <a href="https://abojklo.github.io/lith/">Website</a> &nbsp;·&nbsp;
   <a href="docs/privacy.html">Privacy</a> &nbsp;·&nbsp;
   <a href="docs/terms.html">Terms</a> &nbsp;·&nbsp;
-  <a href="https://github.com/abojklo/lith/issues/new/choose">Report a bug</a>
+  <a href="https://github.com/abojklo/lith/issues/new/choose">Report a bug</a> ·
+  <a href="https://www.tiktok.com/@lithapp">TikTok @lithapp</a>
 </p>
 
 <p align="center"><img src="assets/numbers.png" width="100%" alt="84 exercises, 11 muscle groups, 8 medal tiers, over 17,000 foods and 175 meal dishes"></p>
