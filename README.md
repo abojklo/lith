@@ -21,6 +21,8 @@
 
 > [!NOTE]
 > **Lith is in closed testing.** A small group of testers uses it on iPhone and Android. It isn't in the App Store or Google Play yet, and things can change between versions. Feedback is very welcome.
+>
+> **No ads.** Lith has no ads and no ad SDKs. Please don't send advertising offers.
 
 <h3 align="center">Rank every lift.</h3>
 
