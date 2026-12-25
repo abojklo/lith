@@ -195,6 +195,7 @@ This repo is Lith's public changelog. The app's code stays private. Patch releas
 
 | Version | When | Highlights |
 |---|---|---|
+| [v1.8.0](updates/v1.8.0.md) | 25 Dec 2026 | MTS High Row and MTS Row machines |
 | [1.7](updates/v1.7.0.md) | Dec 2026 | Change your workout, workout buddies, train together live, comeback after being sick, in-app updates on Android. Includes [1.7.1](updates/v1.7.1.md). |
 | [1.6](updates/v1.6.0.md) | Dec 2026 | Accounts and cloud backup across iPhone and Android, glutes, 10 new exercises, news inside the app. Includes 1.6.1. |
 | [1.5](updates/v1.5.md) | Dec 2026 | Build a meal from its ingredients, 12,500 foods, simpler search, weighted back extensions. Includes fixes 1.5.1 to 1.5.2. |
