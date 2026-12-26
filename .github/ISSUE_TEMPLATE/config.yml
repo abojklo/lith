@@ -1,8 +1,11 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Privacy policy
-    url: https://abojklo.github.io/lith/privacy.html
-    about: How Lith handles your data
-  - name: Email lithgym@gmail.com
+  - name: Questions and answers
+    url: https://abojklo.github.io/lith/support.html
+    about: Invites, backups, privacy choices and more
+  - name: Something private
     url: mailto:lithgym@gmail.com
-    about: For anything private, such as account or data questions
+    about: Your account, backup or data. Issues here are public.
+  - name: Security problem
+    url: https://github.com/abojklo/lith/security/advisories/new
+    about: Report it privately, not as an issue

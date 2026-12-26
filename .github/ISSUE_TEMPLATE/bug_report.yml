@@ -4,13 +4,13 @@ labels: ["bug"]
 body:
   - type: markdown
     attributes:
-      value: Thanks for testing Lith. Please don't include passwords or other private details.
+      value: Thanks for testing Lith. This page is public, so please leave out passwords, your email and other private details. Security problems go to [a private report](https://github.com/abojklo/lith/security/advisories/new).
   - type: input
     id: version
     attributes:
       label: App version
-      description: The version number of Lith you are using.
-      placeholder: "1.7.1"
+      description: In the app: Profile, then About Lith.
+      placeholder: "1.8.1"
     validations:
       required: true
   - type: dropdown
@@ -25,8 +25,8 @@ body:
   - type: input
     id: phone
     attributes:
-      label: Phone model
-      placeholder: "Pixel 8, iPhone 14 ..."
+      label: Phone and system version
+      placeholder: "Pixel 8 with Android 16, iPhone 14 with iOS 27"
   - type: textarea
     id: steps
     attributes:
