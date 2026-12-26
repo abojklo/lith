@@ -6,6 +6,7 @@ Every version of Lith, newest first. Each one links to its full notes. Versions 
 
 | Version | Released | What changed |
 |---|---|---|
+| [1.8.2](updates/v1.8.2.md) | 26 Dec 2026 | **Bug fixes.** Edit each set. Different weight or reps in one exercise? Tap "Edit each set" when logging and type them in, Fix a set during the workout. Logged sets show under each exercise. Tap one to change it, An exercise you already swapped no longer comes back in your next workout. |
 | [1.8.1](updates/v1.8.1.md) | 26 Dec 2026 | **Privacy and safety.** All privacy choices in one place, a safer cloud backup, training reminders and photos in feedback. |
 | [1.8.0](updates/v1.8.0.md) | 25 Dec 2026 | **Workouts that fit the day.** Swap exercises mid-workout, adapt to another gym, sets to failure, warm-up exercises and a comeback planner. |
 | [1.7.1](updates/v1.7.1.md) | 22 Dec 2026 | **Train with friends, come back stronger.** Workout buddies, Train together, a comeback plan after being sick and in-app updates on Android. |
