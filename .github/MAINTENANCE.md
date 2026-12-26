@@ -19,7 +19,8 @@ The release script of the apps does this. By hand:
 1. Write `updates/vX.Y.Z.md`. Use the last one as a template: one line of summary, then New, Changes and Fixes. Write for people who train, not for developers.
 2. Run `python3 tools/sync.py --add X.Y.Z --title "Short title" --summary "One sentence."`
 3. Run `python3 tools/check.py`, then commit and push.
-4. Create a GitHub release with the tag `vX.Y.Z` and the same notes. Never attach app files.
+
+Do not create GitHub releases here. GitHub adds a "Source code" download to each one, which is confusing for a private app.
 
 ## Any other change
 
