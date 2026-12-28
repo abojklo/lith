@@ -7,6 +7,7 @@
     ["175", "meal dishes"]
   ],
   "releases": [
+    {"version": "1.8.4", "date": "28 Dec 2026", "title": "Bug fix", "summary": "Sets taken to failure now say \"To failure\". One label was still in Slovak."},
     {"version": "1.8.2", "date": "26 Dec 2026", "title": "Bug fixes", "summary": "Edit each set. Different weight or reps in one exercise? Tap \"Edit each set\" when logging and type them in, Fix a set during the workout. Logged sets show under each exercise. Tap one to change it, An exercise you already swapped no longer comes back in your next workout."},
     {"version": "1.8.1", "date": "26 Dec 2026", "title": "Privacy and safety", "summary": "All privacy choices in one place, a safer cloud backup, training reminders and photos in feedback."},
     {"version": "1.8.0", "date": "25 Dec 2026", "title": "Workouts that fit the day", "summary": "Swap exercises mid-workout, adapt to another gym, sets to failure, warm-up exercises and a comeback planner."},
