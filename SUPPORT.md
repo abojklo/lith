@@ -27,7 +27,7 @@ Lith asks for one so your data is backed up and works on both platforms. If you 
 
 ### Where is my data stored?
 
-On your phone. If you have an account, a private backup is kept on servers in the EU (Ireland). The [privacy policy](https://abojklo.github.io/lith/privacy.html) lists everything.
+On your phone. If you have an account, a private backup is kept on servers in the EU (Ireland). The [privacy policy](https://lithgym.app/privacy.html) lists everything.
 
 ### How do I change what I share?
 

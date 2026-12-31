@@ -13,7 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "lith.json"
 REPO = "https://github.com/abojklo/lith"
-SITE = "https://abojklo.github.io/lith/"
+SITE = "https://lithgym.app/"
 LINK = re.compile(r"\[([^\]]+)\]\(([^)]+)\)")
 
 

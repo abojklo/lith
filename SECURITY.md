@@ -26,7 +26,7 @@ Only the newest version gets fixes. Please update before you report.
 
 ## What counts
 
-In scope: the Lith apps for iPhone and Android, Lith accounts and backups, and the website at abojklo.github.io/lith.
+In scope: the Lith apps for iPhone and Android, Lith accounts and backups, and the website at lithgym.app.
 
 Please don't:
 

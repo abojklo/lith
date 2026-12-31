@@ -28,7 +28,7 @@
     ["How do I get Lith?", "Lith is in closed testing on iPhone and Android, so there are no store listings yet. Email [lithgym@gmail.com](mailto:lithgym@gmail.com) to ask for an invite."],
     ["Is it free?", "Yes. No ads, no subscriptions and nothing to buy."],
     ["Do I need an account?", "Lith asks for one so your data is backed up and works on both platforms. If you don't agree to the privacy policy, you can keep using Lith on your phone without an account."],
-    ["Where is my data stored?", "On your phone. If you have an account, a private backup is kept on servers in the EU (Ireland). The [privacy policy](https://abojklo.github.io/lith/privacy.html) lists everything."],
+    ["Where is my data stored?", "On your phone. If you have an account, a private backup is kept on servers in the EU (Ireland). The [privacy policy](https://lithgym.app/privacy.html) lists everything."],
     ["How do I change what I share?", "Open Profile, then Privacy choices. The leaderboard, buddies and sharing a copy to help improve Lith are all optional, and turning one off deletes that data from the server."],
     ["How do I export or delete my data?", "Both are in Profile: Export my data and Delete my account. If you can't get into the app, email us from the address you signed up with."],
     ["I got a new phone. What now?", "Install Lith and log in with the same account. Your backup is restored, also when you move between iPhone and Android."],

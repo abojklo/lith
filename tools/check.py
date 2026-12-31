@@ -11,7 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
-SITE = "https://abojklo.github.io/lith/"
+SITE = "https://lithgym.app/"
 REPO = "https://github.com/abojklo/lith"
 PAGES = {"index.html": "", "privacy.html": "privacy.html", "terms.html": "terms.html", "support.html": "support.html"}
 VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "wbr"}
@@ -93,11 +93,11 @@ def check_site():
         for u in p.assets:
             if u.startswith("data:"): continue
             if urllib.parse.urlparse(u).scheme: err(name, f"loads something from another site: {u}")
-            elif not (DOCS / u.replace("/lith/", "", 1)).is_file(): err(name, f"missing file {u}")
+            elif not (DOCS / u.removeprefix("/")).is_file(): err(name, f"missing file {u}")
         for u in p.links:
             x = urllib.parse.urlparse(u)
             if x.scheme: continue
-            target = x.path.replace("/lith/", "", 1).lstrip("./") or ("index.html" if x.path else name)
+            target = x.path.removeprefix("/").lstrip("./") or ("index.html" if x.path else name)
             if target not in pages: err(name, f"broken link {u}")
             elif x.fragment and x.fragment not in pages[target].ids: err(name, f"no such section: {u}")
     css = (DOCS / "style.css").read_text()

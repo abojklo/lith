@@ -8,10 +8,10 @@
 </p>
 
 <p align="center">
-  <a href="https://abojklo.github.io/lith/">Website</a> &nbsp;·&nbsp;
+  <a href="https://lithgym.app/">Website</a> &nbsp;·&nbsp;
   <a href="CHANGELOG.md">Changelog</a> &nbsp;·&nbsp;
   <a href="SUPPORT.md">Support and FAQ</a> &nbsp;·&nbsp;
-  <a href="https://abojklo.github.io/lith/privacy.html">Privacy</a> &nbsp;·&nbsp;
+  <a href="https://lithgym.app/privacy.html">Privacy</a> &nbsp;·&nbsp;
   <a href="SECURITY.md">Security</a>
 </p>
 
@@ -88,7 +88,7 @@ Type "kebab with fries" and get every ingredient with grams and macros. Branded 
 - The leaderboard, buddies and data sharing are off until you turn them on, and turning one off deletes that data from the server.
 - You can export your data or delete your account inside the app.
 
-Read the [privacy policy](https://abojklo.github.io/lith/privacy.html) and the [terms of use](https://abojklo.github.io/lith/terms.html). Found a security problem? See [SECURITY.md](SECURITY.md).
+Read the [privacy policy](https://lithgym.app/privacy.html) and the [terms of use](https://lithgym.app/terms.html). Found a security problem? See [SECURITY.md](SECURITY.md).
 
 ## Versions
 
