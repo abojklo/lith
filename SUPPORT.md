@@ -6,7 +6,7 @@ Lith is in closed testing and made by a very small team, so help is personal.
 |---|---|
 | Something is broken | [Report a bug](https://github.com/abojklo/lith/issues/new?template=bug_report.yml), or Profile → Feedback in the app |
 | An idea | [Suggest it](https://github.com/abojklo/lith/issues/new?template=feature_request.yml) |
-| Account, backup or your data | Email [lithgym@gmail.com](mailto:lithgym@gmail.com). Issues are public, so don't post private details there. |
+| Account, backup or your data | Email [info@lithgym.app](mailto:info@lithgym.app). Issues are public, so don't post private details there. |
 | A security problem | [SECURITY.md](SECURITY.md) |
 
 ## FAQ
@@ -15,7 +15,7 @@ Lith is in closed testing and made by a very small team, so help is personal.
 
 ### How do I get Lith?
 
-Lith is in closed testing on iPhone and Android, so there are no store listings yet. Email [lithgym@gmail.com](mailto:lithgym@gmail.com) to ask for an invite.
+Lith is in closed testing on iPhone and Android, so there are no store listings yet. [Sign up to test Lith 2.0](https://forms.gle/43PGbQ8vz43NjzZJ8) and we'll email you when it's ready for your phone.
 
 ### Is it free?
 

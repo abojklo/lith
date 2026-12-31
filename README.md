@@ -8,7 +8,8 @@
 </p>
 
 <p align="center">
-  <a href="https://lithgym.app/">Website</a> &nbsp;·&nbsp;
+  <a href="https://lithgym.app/">lithgym.app</a> &nbsp;·&nbsp;
+  <a href="https://forms.gle/43PGbQ8vz43NjzZJ8">Test Lith 2.0</a> &nbsp;·&nbsp;
   <a href="CHANGELOG.md">Changelog</a> &nbsp;·&nbsp;
   <a href="SUPPORT.md">Support and FAQ</a> &nbsp;·&nbsp;
   <a href="https://lithgym.app/privacy.html">Privacy</a> &nbsp;·&nbsp;
@@ -110,6 +111,7 @@ Older versions are in the [changelog](CHANGELOG.md).
 
 These are plans, not promises.
 
+- Lith 2.0 with cardio
 - Add your gym, so your plan matches its equipment
 - Public release on Google Play
 - Apple Watch app
@@ -119,7 +121,8 @@ These are plans, not promises.
 
 - [Report a bug or suggest an idea](https://github.com/abojklo/lith/issues/new/choose)
 - [Support and FAQ](SUPPORT.md)
-- Ask for an invite or anything private: [lithgym@gmail.com](mailto:lithgym@gmail.com)
+- [Sign up to test Lith 2.0](https://forms.gle/43PGbQ8vz43NjzZJ8)
+- Anything private: [info@lithgym.app](mailto:info@lithgym.app)
 - Follow along: [TikTok](https://www.tiktok.com/@lithapp) · [Instagram](https://www.instagram.com/lith.gym/)
 
 ## Built with

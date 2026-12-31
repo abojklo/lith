@@ -5,7 +5,7 @@
 Please don't open a public issue for a security problem. Use one of these instead:
 
 - [Report it privately on GitHub](https://github.com/abojklo/lith/security/advisories/new)
-- Email [lithgym@gmail.com](mailto:lithgym@gmail.com) with "Security" in the subject
+- Email [info@lithgym.app](mailto:info@lithgym.app) with "Security" in the subject
 
 Tell us what you found, how to repeat it, and which version and platform you used. A screenshot helps, but please leave out other people's data.
 

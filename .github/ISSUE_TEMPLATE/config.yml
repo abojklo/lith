@@ -4,7 +4,7 @@ contact_links:
     url: https://lithgym.app/support.html
     about: Invites, backups, privacy choices and more
   - name: Something private
-    url: mailto:lithgym@gmail.com
+    url: mailto:info@lithgym.app
     about: Your account, backup or data. Issues here are public.
   - name: Security problem
     url: https://github.com/abojklo/lith/security/advisories/new

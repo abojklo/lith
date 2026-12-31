@@ -1,6 +1,6 @@
 # Third-party credits
 
-Lith uses data, fonts, models and libraries made by others. Thank you to all of them. Tell us at [lithgym@gmail.com](mailto:lithgym@gmail.com) if something is missing or wrong.
+Lith uses data, fonts, models and libraries made by others. Thank you to all of them. Tell us at [info@lithgym.app](mailto:info@lithgym.app) if something is missing or wrong.
 
 ## In this repository and on the website
 
